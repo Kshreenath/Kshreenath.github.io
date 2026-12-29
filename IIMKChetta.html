@@ -9,61 +9,9 @@
  * and its underline uses the brand accent (the Report cover supplies its own
  * palette; elsewhere the primary brand token), so both adapt to light and
  * dark schemes. The Report cover overrides the colors, never the layout. */
-.brand-header {
-  width: 100%;
-  min-width: 0;
-  /* The partial owns its space; pages and covers add none of their own. */
-  margin-block: var(--omg-spacing-inset-default);
-  display: flex;
-  align-items: center;
-  gap: var(--omg-spacing-gap-grouped);
-  --brand-header-accent: var(--omg-primary-background);
-}
 
-.brand-header__mark {
-  color: var(--omg-text-primary);
-  width: 15.196px;
-  height: 16px;
-  flex: 0 0 15.196px;
-  display: block;
-}
 
-.brand-header__mark svg {
-  width: 15.196px;
-  height: 16px;
-  display: block;
-}
 
-.brand-header__accent { fill: var(--brand-header-accent); }
-
-.brand-header__text {
-  margin: 0;
-  min-width: 0;
-  color: var(--omg-text-secondary);
-  overflow-wrap: anywhere;
-  --omg-text-style: labelProseSm;
-  font-optical-sizing: auto;
-  font-variation-settings: "opsz" 18;
-  font-variant-numeric: normal;
-  font-variant-alternates: styleset(inter-ss07, inter-ss08) character-variant(inter-cv08, inter-cv10, inter-cv11);
-  font-family: InterVariable, Inter, system-ui, sans-serif;
-  font-weight: 480;
-  font-size: 0.6875rem;
-  line-height: 1.25rem;
-  letter-spacing: 0.005em;
-  font-feature-settings: normal;
-  --omg-emphasis-style: labelProseSm;
-  --omg-emphasis-font-optical-sizing: auto;
-  --omg-emphasis-font-variation-settings: "opsz" 18;
-  --omg-emphasis-font-variant-numeric: normal;
-  --omg-emphasis-font-variant-alternates: styleset(inter-ss07, inter-ss08) character-variant(inter-cv08, inter-cv10, inter-cv11);
-  --omg-emphasis-font-family: InterVariable, Inter, system-ui, sans-serif;
-  --omg-emphasis-font-weight: 480;
-  --omg-emphasis-font-size: 0.6875rem;
-  --omg-emphasis-line-height: 1.25rem;
-  --omg-emphasis-letter-spacing: 0.005em;
-  --omg-emphasis-font-feature-settings: normal;
-}
 </style><style>/* Inter 4.1 — Copyright (c) 2016 The Inter Project Authors.
    SIL Open Font License 1.1 — http://scripts.sil.org/OFL */
 @font-face {
